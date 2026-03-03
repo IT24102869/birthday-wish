@@ -42,9 +42,7 @@ export const birthdayData = {
     { src: pic1, caption: "That day we couldn’t stop laughing 😂" },
     { src: pic2, caption: "A perfect candid moment ✨" },
     { src: pic3, caption: "One of my favorites 💛" },
-    { src: pic4, caption: "2nd Birthday 💛" },
-    { src: pic5, caption: "2nd Birthday 💛" },
-    { src: pic6, caption: "2nd Birthday 💛" },
+   
    
   ],
 
